@@ -1,0 +1,10 @@
+module load Python/3.9.6-GCCcore-11.2.0
+python3 -m venv /ess/p697/cluster/users/parekh/2025-08-20_FEMA_compiled/setup_py3
+source /ess/p697/cluster/users/parekh/2025-08-20_FEMA_compiled/setup_py3/bin/activate
+
+pip install pandas
+pip install numpy
+pip install math
+pip install pyreadstat
+pip install jupyter
+pip install scipy
